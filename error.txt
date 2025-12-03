@@ -1,0 +1,666 @@
+[33m[1mDeprecation Warning[0m [[34mlegacy-js-api[0m]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+[33m[1mDeprecation Warning[0m [[34mimport[0m]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+[34m  ╷[0m
+[34m5 │[0m @import [31m"../../node_modules/bootstrap/scss/_functions.scss"[0m;
+[34m  │[0m [31m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[34m  ╵[0m
+    src\scss\theme.scss 5:9  root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mimport[0m]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+[34m  ╷[0m
+[34m6 │[0m @import [31m"theme/functions"[0m;
+[34m  │[0m [31m        ^^^^^^^^^^^^^^^^^[0m
+[34m  ╵[0m
+    src\scss\theme.scss 6:9  root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mimport[0m]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+[34m  ╷[0m
+[34m8 │[0m @import [31m"../../node_modules/bootstrap/scss/mixins"[0m;
+[34m  │[0m [31m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[34m  ╵[0m
+    src\scss\theme.scss 8:9  root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mimport[0m]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+[34m  ╷[0m
+[34m9 │[0m @import [31m"theme/mixins"[0m;
+[34m  │[0m [31m        ^^^^^^^^^^^^^^[0m
+[34m  ╵[0m
+    src\scss\theme.scss 9:9  root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mimport[0m]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+[34m   ╷[0m
+[34m11 │[0m @import [31m"user-variables"[0m;
+[34m   │[0m [31m        ^^^^^^^^^^^^^^^^[0m
+[34m   ╵[0m
+    src\scss\theme.scss 11:9  root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mlegacy-js-api[0m]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+[33m[1mDeprecation Warning[0m [[34mimport[0m]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+[34m  ╷[0m
+[34m5 │[0m @import [31m"../../node_modules/bootstrap/scss/_functions.scss"[0m;
+[34m  │[0m [31m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[34m  ╵[0m
+    src\scss\theme.scss 5:9  root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mimport[0m]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+[34m  ╷[0m
+[34m6 │[0m @import [31m"theme/functions"[0m;
+[34m  │[0m [31m        ^^^^^^^^^^^^^^^^^[0m
+[34m  ╵[0m
+    src\scss\theme.scss 6:9  root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mimport[0m]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+[34m  ╷[0m
+[34m8 │[0m @import [31m"../../node_modules/bootstrap/scss/mixins"[0m;
+[34m  │[0m [31m        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[34m  ╵[0m
+    src\scss\theme.scss 8:9  root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mimport[0m]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+[34m  ╷[0m
+[34m9 │[0m @import [31m"theme/mixins"[0m;
+[34m  │[0m [31m        ^^^^^^^^^^^^^^[0m
+[34m  ╵[0m
+    src\scss\theme.scss 9:9  root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mimport[0m]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+[34m   ╷[0m
+[34m11 │[0m @import [31m"user-variables"[0m;
+[34m   │[0m [31m        ^^^^^^^^^^^^^^^^[0m
+[34m   ╵[0m
+    src\scss\theme.scss 11:9  root stylesheet
+
+(node:3924) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[33m[1mDeprecation Warning[0m [[34mglobal-builtin[0m]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use meta.type-of instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+[34m   ╷[0m
+[34m33 │[0m @if [31mtype-of($rfs-factor)[0m != number or $rfs-factor <= 1 {
+[34m   │[0m [31m    ^^^^^^^^^^^^^^^^^^^^[0m
+[34m   ╵[0m
+    node_modules\bootstrap\scss\vendor\_rfs.scss 33:5  @import
+    node_modules\bootstrap\scss\_mixins.scss 6:9       @import
+    src\scss\theme.scss 8:9                            root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mglobal-builtin[0m]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use meta.type-of instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+[34m   ╷[0m
+[34m33 │[0m @if [31mtype-of($rfs-factor)[0m != number or $rfs-factor <= 1 {
+[34m   │[0m [31m    ^^^^^^^^^^^^^^^^^^^^[0m
+[34m   ╵[0m
+    node_modules\bootstrap\scss\vendor\_rfs.scss 33:5  @import
+    node_modules\bootstrap\scss\_mixins.scss 6:9       @import
+    src\scss\theme.scss 8:9                            root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mglobal-builtin[0m]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use math.unit instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+[34m   ╷[0m
+[34m53 │[0m $rfs-base-value-unit: [31munit($rfs-base-value)[0m;
+[34m   │[0m [31m                      ^^^^^^^^^^^^^^^^^^^^^[0m
+[34m   ╵[0m
+    node_modules\bootstrap\scss\vendor\_rfs.scss 53:23  @import
+    node_modules\bootstrap\scss\_mixins.scss 6:9        @import
+    src\scss\theme.scss 8:9                             root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mglobal-builtin[0m]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use math.unit instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+[34m   ╷[0m
+[34m53 │[0m $rfs-base-value-unit: [31munit($rfs-base-value)[0m;
+[34m   │[0m [31m                      ^^^^^^^^^^^^^^^^^^^^^[0m
+[34m   ╵[0m
+    node_modules\bootstrap\scss\vendor\_rfs.scss 53:23  @import
+    node_modules\bootstrap\scss\_mixins.scss 6:9        @import
+    src\scss\theme.scss 8:9                             root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mslash-div[0m]: Using / for division outside of calc() is deprecated and will be removed in Dart Sass 2.0.0.
+
+Recommendation: math.div(1, $rfs-rem-value) or calc(1 / $rfs-rem-value)
+
+More info and automated migrator: https://sass-lang.com/d/slash-div
+
+[34m   ╷[0m
+[34m60 │[0m   $rfs-base-value: $rfs-base-value / ($rfs-base-value * 0 + [31m1 / $rfs-rem-value[0m);
+[34m   │[0m [31m                                                            ^^^^^^^^^^^^^^^^^^[0m
+[34m   ╵[0m
+    node_modules\bootstrap\scss\vendor\_rfs.scss 60:61  @import
+    node_modules\bootstrap\scss\_mixins.scss 6:9        @import
+    src\scss\theme.scss 8:9                             root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mslash-div[0m]: Using / for division outside of calc() is deprecated and will be removed in Dart Sass 2.0.0.
+
+Recommendation: math.div($rfs-base-value, $rfs-base-value * 0 + 1 / $rfs-rem-value) or calc($rfs-base-value / ($rfs-base-value * 0 + 1 / $rfs-rem-value))
+
+More info and automated migrator: https://sass-lang.com/d/slash-div
+
+[34m   ╷[0m
+[34m60 │[0m   $rfs-base-value: [31m$rfs-base-value / ($rfs-base-value * 0 + 1 / $rfs-rem-value)[0m;
+[34m   │[0m [31m                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[34m   ╵[0m
+    node_modules\bootstrap\scss\vendor\_rfs.scss 60:20  @import
+    node_modules\bootstrap\scss\_mixins.scss 6:9        @import
+    src\scss\theme.scss 8:9                             root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mslash-div[0m]: Using / for division outside of calc() is deprecated and will be removed in Dart Sass 2.0.0.
+
+Recommendation: math.div(1, $rfs-rem-value) or calc(1 / $rfs-rem-value)
+
+More info and automated migrator: https://sass-lang.com/d/slash-div
+
+[34m   ╷[0m
+[34m60 │[0m   $rfs-base-value: $rfs-base-value / ($rfs-base-value * 0 + [31m1 / $rfs-rem-value[0m);
+[34m   │[0m [31m                                                            ^^^^^^^^^^^^^^^^^^[0m
+[34m   ╵[0m
+    node_modules\bootstrap\scss\vendor\_rfs.scss 60:61  @import
+    node_modules\bootstrap\scss\_mixins.scss 6:9        @import
+    src\scss\theme.scss 8:9                             root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mslash-div[0m]: Using / for division outside of calc() is deprecated and will be removed in Dart Sass 2.0.0.
+
+Recommendation: math.div($rfs-base-value, $rfs-base-value * 0 + 1 / $rfs-rem-value) or calc($rfs-base-value / ($rfs-base-value * 0 + 1 / $rfs-rem-value))
+
+More info and automated migrator: https://sass-lang.com/d/slash-div
+
+[34m   ╷[0m
+[34m60 │[0m   $rfs-base-value: [31m$rfs-base-value / ($rfs-base-value * 0 + 1 / $rfs-rem-value)[0m;
+[34m   │[0m [31m                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[34m   ╵[0m
+    node_modules\bootstrap\scss\vendor\_rfs.scss 60:20  @import
+    node_modules\bootstrap\scss\_mixins.scss 6:9        @import
+    src\scss\theme.scss 8:9                             root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mglobal-builtin[0m]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use math.unit instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+[34m   ╷[0m
+[34m64 │[0m $rfs-breakpoint-unit-cache: [31munit($rfs-breakpoint)[0m;
+[34m   │[0m [31m                            ^^^^^^^^^^^^^^^^^^^^^[0m
+[34m   ╵[0m
+    node_modules\bootstrap\scss\vendor\_rfs.scss 64:29  @import
+    node_modules\bootstrap\scss\_mixins.scss 6:9        @import
+    src\scss\theme.scss 8:9                             root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mglobal-builtin[0m]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use math.unit instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+[34m   ╷[0m
+[34m64 │[0m $rfs-breakpoint-unit-cache: [31munit($rfs-breakpoint)[0m;
+[34m   │[0m [31m                            ^^^^^^^^^^^^^^^^^^^^^[0m
+[34m   ╵[0m
+    node_modules\bootstrap\scss\vendor\_rfs.scss 64:29  @import
+    node_modules\bootstrap\scss\_mixins.scss 6:9        @import
+    src\scss\theme.scss 8:9                             root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mslash-div[0m]: Using / for division outside of calc() is deprecated and will be removed in Dart Sass 2.0.0.
+
+Recommendation: math.div($rfs-breakpoint, $rfs-breakpoint * 0 + 1) or calc($rfs-breakpoint / ($rfs-breakpoint * 0 + 1))
+
+More info and automated migrator: https://sass-lang.com/d/slash-div
+
+[34m   ╷[0m
+[34m68 │[0m   $rfs-breakpoint: [31m$rfs-breakpoint / ($rfs-breakpoint * 0 + 1)[0m;
+[34m   │[0m [31m                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[34m   ╵[0m
+    node_modules\bootstrap\scss\vendor\_rfs.scss 68:20  @import
+    node_modules\bootstrap\scss\_mixins.scss 6:9        @import
+    src\scss\theme.scss 8:9                             root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mslash-div[0m]: Using / for division outside of calc() is deprecated and will be removed in Dart Sass 2.0.0.
+
+Recommendation: math.div($rfs-breakpoint, $rfs-breakpoint * 0 + 1) or calc($rfs-breakpoint / ($rfs-breakpoint * 0 + 1))
+
+More info and automated migrator: https://sass-lang.com/d/slash-div
+
+[34m   ╷[0m
+[34m68 │[0m   $rfs-breakpoint: [31m$rfs-breakpoint / ($rfs-breakpoint * 0 + 1)[0m;
+[34m   │[0m [31m                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[34m   ╵[0m
+    node_modules\bootstrap\scss\vendor\_rfs.scss 68:20  @import
+    node_modules\bootstrap\scss\_mixins.scss 6:9        @import
+    src\scss\theme.scss 8:9                             root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mglobal-builtin[0m]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use map.merge instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+[34m   ╷[0m
+[34m8  │[0m   $container-max-widths: [31mmap-merge([0m
+[34m   │[0m [31m┌[0m[31m────────────────────────^[0m
+[34m9  │[0m [31m│[0m [31m  ([0m
+[34m10 │[0m [31m│[0m [31m    sm: 540px,[0m
+[34m11 │[0m [31m│[0m [31m    md: 720px,[0m
+[34m12 │[0m [31m│[0m [31m    lg: 960px,[0m
+[34m13 │[0m [31m│[0m [31m    xl: 1140px,[0m
+[34m14 │[0m [31m│[0m [31m    xxl: 1480px,[0m
+[34m15 │[0m [31m│[0m [31m  ),[0m
+[34m16 │[0m [31m│[0m [31m  $container-max-widths[0m
+[34m17 │[0m [31m│[0m [31m)[0m;
+[34m   │[0m [31m└[0m[31m─^[0m
+[34m   ╵[0m
+    src\scss\theme\_variables.scss 8:24  @import
+    src\scss\theme.scss 12:9             root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mglobal-builtin[0m]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use map.merge instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+[34m   ╷[0m
+[34m8  │[0m   $container-max-widths: [31mmap-merge([0m
+[34m   │[0m [31m┌[0m[31m────────────────────────^[0m
+[34m9  │[0m [31m│[0m [31m  ([0m
+[34m10 │[0m [31m│[0m [31m    sm: 540px,[0m
+[34m11 │[0m [31m│[0m [31m    md: 720px,[0m
+[34m12 │[0m [31m│[0m [31m    lg: 960px,[0m
+[34m13 │[0m [31m│[0m [31m    xl: 1140px,[0m
+[34m14 │[0m [31m│[0m [31m    xxl: 1480px,[0m
+[34m15 │[0m [31m│[0m [31m  ),[0m
+[34m16 │[0m [31m│[0m [31m  $container-max-widths[0m
+[34m17 │[0m [31m│[0m [31m)[0m;
+[34m   │[0m [31m└[0m[31m─^[0m
+[34m   ╵[0m
+    src\scss\theme\_variables.scss 8:24  @import
+    src\scss\theme.scss 12:9             root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mglobal-builtin[0m]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use map.merge instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+[34m   ╷[0m
+[34m20 │[0m   $grid-breakpoints: [31mmap-merge([0m
+[34m   │[0m [31m┌[0m[31m────────────────────^[0m
+[34m21 │[0m [31m│[0m [31m  ([0m
+[34m22 │[0m [31m│[0m [31m    xs: 0,[0m
+[34m23 │[0m [31m│[0m [31m    sm: 576px,[0m
+[34m24 │[0m [31m│[0m [31m    md: 768px,[0m
+[34m25 │[0m [31m│[0m [31m    lg: 992px,[0m
+[34m26 │[0m [31m│[0m [31m    xl: 1200px,[0m
+[34m27 │[0m [31m│[0m [31m    xxl: 1540px,[0m
+[34m28 │[0m [31m│[0m [31m  ),[0m
+[34m29 │[0m [31m│[0m [31m  $grid-breakpoints[0m
+[34m30 │[0m [31m│[0m [31m)[0m;
+[34m   │[0m [31m└[0m[31m─^[0m
+[34m   ╵[0m
+    src\scss\theme\_variables.scss 20:20  @import
+    src\scss\theme.scss 12:9              root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mglobal-builtin[0m]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use map.merge instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+[34m   ╷[0m
+[34m20 │[0m   $grid-breakpoints: [31mmap-merge([0m
+[34m   │[0m [31m┌[0m[31m────────────────────^[0m
+[34m21 │[0m [31m│[0m [31m  ([0m
+[34m22 │[0m [31m│[0m [31m    xs: 0,[0m
+[34m23 │[0m [31m│[0m [31m    sm: 576px,[0m
+[34m24 │[0m [31m│[0m [31m    md: 768px,[0m
+[34m25 │[0m [31m│[0m [31m    lg: 992px,[0m
+[34m26 │[0m [31m│[0m [31m    xl: 1200px,[0m
+[34m27 │[0m [31m│[0m [31m    xxl: 1540px,[0m
+[34m28 │[0m [31m│[0m [31m  ),[0m
+[34m29 │[0m [31m│[0m [31m  $grid-breakpoints[0m
+[34m30 │[0m [31m│[0m [31m)[0m;
+[34m   │[0m [31m└[0m[31m─^[0m
+[34m   ╵[0m
+    src\scss\theme\_variables.scss 20:20  @import
+    src\scss\theme.scss 12:9              root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mfunction-units[0m]: $weight: Passing a number without unit % (85) is deprecated.
+
+To preserve current behavior: $weight * 1%
+
+More info: https://sass-lang.com/d/function-units
+
+[34m    ╷[0m
+[34m156 │[0m   @return [31mmix(white, $color, $weight)[0m;
+[34m    │[0m [31m          ^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[34m    ╵[0m
+    node_modules\bootstrap\scss\_functions.scss 156:11  tint-color()
+    src\scss\theme\_variables.scss 119:16               @import
+    src\scss\theme.scss 12:9                            root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mfunction-units[0m]: $weight: Passing a number without unit % (85) is deprecated.
+
+To preserve current behavior: $weight * 1%
+
+More info: https://sass-lang.com/d/function-units
+
+[34m    ╷[0m
+[34m156 │[0m   @return [31mmix(white, $color, $weight)[0m;
+[34m    │[0m [31m          ^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[34m    ╵[0m
+    node_modules\bootstrap\scss\_functions.scss 156:11  tint-color()
+    src\scss\theme\_variables.scss 119:16               @import
+    src\scss\theme.scss 12:9                            root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mslash-div[0m]: Using / for division outside of calc() is deprecated and will be removed in Dart Sass 2.0.0.
+
+Recommendation: math.div(1, pow($type-scale, 2)) or calc(1 / pow($type-scale, 2))
+
+More info and automated migrator: https://sass-lang.com/d/slash-div
+
+[34m    ╷[0m
+[34m249 │[0m     '-2': [31m1 / pow($type-scale, 2)[0m * $font-size-base,
+[34m    │[0m [31m          ^^^^^^^^^^^^^^^^^^^^^^^[0m
+[34m    ╵[0m
+    src\scss\theme\_variables.scss 249:11  @import
+    src\scss\theme.scss 12:9               root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mslash-div[0m]: Using / for division outside of calc() is deprecated and will be removed in Dart Sass 2.0.0.
+
+Recommendation: math.div(1, pow($type-scale, 2)) or calc(1 / pow($type-scale, 2))
+
+More info and automated migrator: https://sass-lang.com/d/slash-div
+
+[34m    ╷[0m
+[34m249 │[0m     '-2': [31m1 / pow($type-scale, 2)[0m * $font-size-base,
+[34m    │[0m [31m          ^^^^^^^^^^^^^^^^^^^^^^^[0m
+[34m    ╵[0m
+    src\scss\theme\_variables.scss 249:11  @import
+    src\scss\theme.scss 12:9               root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mslash-div[0m]: Using / for division outside of calc() is deprecated and will be removed in Dart Sass 2.0.0.
+
+Recommendation: math.div(1, $type-scale) or calc(1 / $type-scale)
+
+More info and automated migrator: https://sass-lang.com/d/slash-div
+
+[34m    ╷[0m
+[34m250 │[0m     '-1': [31m1 / $type-scale[0m * $font-size-base,
+[34m    │[0m [31m          ^^^^^^^^^^^^^^^[0m
+[34m    ╵[0m
+    src\scss\theme\_variables.scss 250:11  @import
+    src\scss\theme.scss 12:9               root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mslash-div[0m]: Using / for division outside of calc() is deprecated and will be removed in Dart Sass 2.0.0.
+
+Recommendation: math.div(1, $type-scale) or calc(1 / $type-scale)
+
+More info and automated migrator: https://sass-lang.com/d/slash-div
+
+[34m    ╷[0m
+[34m250 │[0m     '-1': [31m1 / $type-scale[0m * $font-size-base,
+[34m    │[0m [31m          ^^^^^^^^^^^^^^^[0m
+[34m    ╵[0m
+    src\scss\theme\_variables.scss 250:11  @import
+    src\scss\theme.scss 12:9               root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mcolor-functions[0m]: fade-in() is deprecated. Suggestions:
+
+color.scale($color, $alpha: 6.25%)
+color.adjust($color, $alpha: 0.05)
+
+More info: https://sass-lang.com/d/color-functions
+
+[34m     ╷[0m
+[34m1188 │[0m $popover-arrow-outer-color:         [31mfade-in($popover-border-color, .05)[0m !default;
+[34m     │[0m [31m                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[34m     ╵[0m
+    node_modules\bootstrap\scss\_variables.scss 1188:37  @import
+    src\scss\theme.scss 14:9                             root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mcolor-functions[0m]: fade-in() is deprecated. Suggestions:
+
+color.scale($color, $alpha: 6.25%)
+color.adjust($color, $alpha: 0.05)
+
+More info: https://sass-lang.com/d/color-functions
+
+[34m     ╷[0m
+[34m1188 │[0m $popover-arrow-outer-color:         [31mfade-in($popover-border-color, .05)[0m !default;
+[34m     │[0m [31m                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[34m     ╵[0m
+    node_modules\bootstrap\scss\_variables.scss 1188:37  @import
+    src\scss\theme.scss 14:9                             root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mfunction-units[0m]: $weight: Passing a number without unit % (100) is deprecated.
+
+To preserve current behavior: $weight * 1%
+
+More info: https://sass-lang.com/d/function-units
+
+[34m    ╷[0m
+[34m150 │[0m   @return [31mmix(rgba($foreground, 1), $background, opacity($foreground) * 100)[0m;
+[34m    │[0m [31m          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[34m    ╵[0m
+    node_modules\bootstrap\scss\_functions.scss 150:11            opaque()
+    node_modules\bootstrap\scss\mixins\_table-variants.scss 4:28  table-variant()
+    node_modules\bootstrap\scss\_tables.scss 134:3                @import
+    src\scss\_bootstrap.scss 19:9                                 @import
+    src\scss\theme.scss 19:9                                      root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mfunction-units[0m]: $weight: Passing a number without unit % (100) is deprecated.
+
+To preserve current behavior: $weight * 1%
+
+More info: https://sass-lang.com/d/function-units
+
+[34m    ╷[0m
+[34m150 │[0m   @return [31mmix(rgba($foreground, 1), $background, opacity($foreground) * 100)[0m;
+[34m    │[0m [31m          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[34m    ╵[0m
+    node_modules\bootstrap\scss\_functions.scss 150:11            opaque()
+    node_modules\bootstrap\scss\mixins\_table-variants.scss 4:28  table-variant()
+    node_modules\bootstrap\scss\_tables.scss 134:3                @import
+    src\scss\_bootstrap.scss 19:9                                 @import
+    src\scss\theme.scss 19:9                                      root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mcolor-functions[0m]: red() is deprecated. Suggestion:
+
+color.channel($color, "red", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+
+[34m    ╷[0m
+[34m134 │[0m     "r": [31mred($color)[0m,
+[34m    │[0m [31m         ^^^^^^^^^^^[0m
+[34m    ╵[0m
+    node_modules\bootstrap\scss\_functions.scss 134:10            luminance()
+    node_modules\bootstrap\scss\_functions.scss 123:8             contrast-ratio()
+    node_modules\bootstrap\scss\_functions.scss 108:22            color-contrast()
+    node_modules\bootstrap\scss\mixins\_table-variants.scss 4:13  table-variant()
+    node_modules\bootstrap\scss\_tables.scss 134:3                @import
+    src\scss\_bootstrap.scss 19:9                                 @import
+    src\scss\theme.scss 19:9                                      root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mcolor-functions[0m]: red() is deprecated. Suggestion:
+
+color.channel($color, "red", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+
+[34m    ╷[0m
+[34m134 │[0m     "r": [31mred($color)[0m,
+[34m    │[0m [31m         ^^^^^^^^^^^[0m
+[34m    ╵[0m
+    node_modules\bootstrap\scss\_functions.scss 134:10            luminance()
+    node_modules\bootstrap\scss\_functions.scss 123:8             contrast-ratio()
+    node_modules\bootstrap\scss\_functions.scss 108:22            color-contrast()
+    node_modules\bootstrap\scss\mixins\_table-variants.scss 4:13  table-variant()
+    node_modules\bootstrap\scss\_tables.scss 134:3                @import
+    src\scss\_bootstrap.scss 19:9                                 @import
+    src\scss\theme.scss 19:9                                      root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mcolor-functions[0m]: green() is deprecated. Suggestion:
+
+color.channel($color, "green", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+
+[34m    ╷[0m
+[34m135 │[0m     "g": [31mgreen($color)[0m,
+[34m    │[0m [31m         ^^^^^^^^^^^^^[0m
+[34m    ╵[0m
+    node_modules\bootstrap\scss\_functions.scss 135:10            luminance()
+    node_modules\bootstrap\scss\_functions.scss 123:8             contrast-ratio()
+    node_modules\bootstrap\scss\_functions.scss 108:22            color-contrast()
+    node_modules\bootstrap\scss\mixins\_table-variants.scss 4:13  table-variant()
+    node_modules\bootstrap\scss\_tables.scss 134:3                @import
+    src\scss\_bootstrap.scss 19:9                                 @import
+    src\scss\theme.scss 19:9                                      root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mcolor-functions[0m]: green() is deprecated. Suggestion:
+
+color.channel($color, "green", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+
+[34m    ╷[0m
+[34m135 │[0m     "g": [31mgreen($color)[0m,
+[34m    │[0m [31m         ^^^^^^^^^^^^^[0m
+[34m    ╵[0m
+    node_modules\bootstrap\scss\_functions.scss 135:10            luminance()
+    node_modules\bootstrap\scss\_functions.scss 123:8             contrast-ratio()
+    node_modules\bootstrap\scss\_functions.scss 108:22            color-contrast()
+    node_modules\bootstrap\scss\mixins\_table-variants.scss 4:13  table-variant()
+    node_modules\bootstrap\scss\_tables.scss 134:3                @import
+    src\scss\_bootstrap.scss 19:9                                 @import
+    src\scss\theme.scss 19:9                                      root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mcolor-functions[0m]: blue() is deprecated. Suggestion:
+
+color.channel($color, "blue", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+
+[34m    ╷[0m
+[34m136 │[0m     "b": [31mblue($color)[0m
+[34m    │[0m [31m         ^^^^^^^^^^^^[0m
+[34m    ╵[0m
+    node_modules\bootstrap\scss\_functions.scss 136:10            luminance()
+    node_modules\bootstrap\scss\_functions.scss 123:8             contrast-ratio()
+    node_modules\bootstrap\scss\_functions.scss 108:22            color-contrast()
+    node_modules\bootstrap\scss\mixins\_table-variants.scss 4:13  table-variant()
+    node_modules\bootstrap\scss\_tables.scss 134:3                @import
+    src\scss\_bootstrap.scss 19:9                                 @import
+    src\scss\theme.scss 19:9                                      root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mcolor-functions[0m]: blue() is deprecated. Suggestion:
+
+color.channel($color, "blue", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+
+[34m    ╷[0m
+[34m136 │[0m     "b": [31mblue($color)[0m
+[34m    │[0m [31m         ^^^^^^^^^^^^[0m
+[34m    ╵[0m
+    node_modules\bootstrap\scss\_functions.scss 136:10            luminance()
+    node_modules\bootstrap\scss\_functions.scss 123:8             contrast-ratio()
+    node_modules\bootstrap\scss\_functions.scss 108:22            color-contrast()
+    node_modules\bootstrap\scss\mixins\_table-variants.scss 4:13  table-variant()
+    node_modules\bootstrap\scss\_tables.scss 134:3                @import
+    src\scss\_bootstrap.scss 19:9                                 @import
+    src\scss\theme.scss 19:9                                      root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mcolor-functions[0m]: darken() is deprecated. Suggestions:
+
+color.scale($color, $lightness: -100%)
+color.adjust($color, $lightness: -15%)
+
+More info: https://sass-lang.com/d/color-functions
+
+[34m  ╷[0m
+[34m7 │[0m       color: [31mdarken($value, 15%)[0m !important;
+[34m  │[0m [31m             ^^^^^^^^^^^^^^^^^^^[0m
+[34m  ╵[0m
+    src\scss\theme\helpers\_colored-links.scss 7:14  @import
+    src\scss\theme\_helpers.scss 6:9                 @import
+    src\scss\theme\_theme.scss 3:9                   @import
+    src\scss\theme.scss 24:9                         root stylesheet
+
+[33m[1mDeprecation Warning[0m [[34mcolor-functions[0m]: darken() is deprecated. Suggestions:
+
+color.scale($color, $lightness: -100%)
+color.adjust($color, $lightness: -15%)
+
+More info: https://sass-lang.com/d/color-functions
+
+[34m  ╷[0m
+[34m7 │[0m       color: [31mdarken($value, 15%)[0m !important;
+[34m  │[0m [31m             ^^^^^^^^^^^^^^^^^^^[0m
+[34m  ╵[0m
+    src\scss\theme\helpers\_colored-links.scss 7:14  @import
+    src\scss\theme\_helpers.scss 6:9                 @import
+    src\scss\theme\_theme.scss 3:9                   @import
+    src\scss\theme.scss 24:9                         root stylesheet
+
+[33m[1mWarning[0m: 333 repetitive deprecation warnings omitted.
+
+[33m[1mWarning[0m: 333 repetitive deprecation warnings omitted.
+
+Browserslist: caniuse-lite is outdated. Please run:
+npx browserslist@latest --update-db
+
+Why you should do it regularly:
+https://github.com/browserslist/browserslist#browsers-data-updating
+[[35m20:25:32[39m] '[36mscript:webpack[39m' [31merrored after[39m [35m7.69 s[39m
+[[35m20:25:32[39m] Error: error:0308010C:digital envelope routines::unsupported
+    at new Hash (node:internal/crypto/hash:103:19)
+    at Object.createHash (node:crypto:145:10)
+    at module.exports (C:\Users\user\Desktop\All project 26\Flint Michigan Usa\target 1 (golden gate restaurant)\golden_gate_2.0\node_modules\webpack\lib\util\createHash.js:135:53)
+    at NormalModule._initBuildHash (C:\Users\user\Desktop\All project 26\Flint Michigan Usa\target 1 (golden gate restaurant)\golden_gate_2.0\node_modules\webpack\lib\NormalModule.js:417:16)
+    at handleParseError (C:\Users\user\Desktop\All project 26\Flint Michigan Usa\target 1 (golden gate restaurant)\golden_gate_2.0\node_modules\webpack\lib\NormalModule.js:471:10)
+    at C:\Users\user\Desktop\All project 26\Flint Michigan Usa\target 1 (golden gate restaurant)\golden_gate_2.0\node_modules\webpack\lib\NormalModule.js:503:5
+    at C:\Users\user\Desktop\All project 26\Flint Michigan Usa\target 1 (golden gate restaurant)\golden_gate_2.0\node_modules\webpack\lib\NormalModule.js:358:12
+    at C:\Users\user\Desktop\All project 26\Flint Michigan Usa\target 1 (golden gate restaurant)\golden_gate_2.0\node_modules\loader-runner\lib\LoaderRunner.js:373:3
+    at iterateNormalLoaders (C:\Users\user\Desktop\All project 26\Flint Michigan Usa\target 1 (golden gate restaurant)\golden_gate_2.0\node_modules\loader-runner\lib\LoaderRunner.js:214:10)
+    at Array.<anonymous> (C:\Users\user\Desktop\All project 26\Flint Michigan Usa\target 1 (golden gate restaurant)\golden_gate_2.0\node_modules\loader-runner\lib\LoaderRunner.js:205:4)
+[[35m20:25:32[39m] '[36mcompile[39m' [31merrored after[39m [35m7.69 s[39m
+[[35m20:25:32[39m] '[36mcompile:all[39m' [31merrored after[39m [35m7.69 s[39m
+[[35m20:25:32[39m] '[36mbuild[39m' [31merrored after[39m [35m7.87 s[39m
